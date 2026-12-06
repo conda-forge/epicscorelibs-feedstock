@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.0.10.99.0.2"
+  version: "7.0.11.99.0.0"
 
 package:
   name: epicscorelibs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/e/epicscorelibs/epicscorelibs-${{ version }}.tar.gz
-  sha256: a5de1b5144fe3e64593f396f94c5b4389338118963d29d50349d7d28059acd2e
+  sha256: 23455e2af96d616dd2ca167b430725a40f6c8cc4272cbd9747cfabdbbea7d973
   patches:
     # These three patches together adapt epicscorelibs to use the
     # epics-base conda package's shared libraries, headers, and DBD files
